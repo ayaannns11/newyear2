@@ -1,0 +1,15 @@
+{
+  "name": "janvi-new-year-2027",
+  "private": true,
+  "version": "1.4.0",
+  "description": "A lightweight New Year wish from Sudhanshu to Janvi with floating hearts and butterflies.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check src/main.js && node --check src/motion.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module"
+}
